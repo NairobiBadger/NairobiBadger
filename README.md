@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm NairobiBadger 🎨
 
-<!--
-**NairobiBadger/NairobiBadger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer. Turning coffee into commits.
 
-Here are some ideas to get you started:
+> Hello there! Reading about CS history. Mostly Rust & WebAssembly. Never far from surfing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I keep a notebook of error messages.
+
+**What do you do?**
+I'm a frontend developer. Probably debugging something. Based in Madrid, Spain.
+
+**What do you do outside of code?**
+Loves home labs and mechanical keyboards. Always up for a good book recommendation.
+
+**What are you working on right now?**
+Exploring type systems; Learning Zig and Java; Building a self-hosted dashboard.
+
+**What do you work with?**
+JavaScript, Swift & iOS, JavaScript & React, PHP, Python & Django.
